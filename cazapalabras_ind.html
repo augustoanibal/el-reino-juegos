@@ -376,7 +376,7 @@
           <div class="hud-item">⭐ PUNTOS: <span class="value" id="scoreDisplay">0</span></div>
         </div>
         <div class="hud-right">
-          <div class="hud-item">⏱️ TIEMPO: <span class="value highlight" id="timerDisplay">20</span>s</div>
+          <div class="hud-item">⏱️ TIEMPO: <span class="value highlight" id="timerDisplay">40</span>s</div>
           <div class="hud-item">📚 RONDA: <span class="value" id="levelDisplay">1</span></div>
         </div>
       </div>
@@ -388,7 +388,7 @@
       <div class="center-overlay" id="centerOverlay">
         <div class="big-title" id="overlayTitle">CAZAPALABRAS</div>
         <div class="sub-title" id="overlaySub"></div>
-        <div class="info-text" id="overlayInfo">Encuentra las parejas de palabras<br>⏱️ Ronda 1: 20s · Ronda 2: 15s · Ronda 3: 10s</div>
+        <div class="info-text" id="overlayInfo">Encuentra las parejas de palabras<br>⏱️ Ronda 1: 40s · Ronda 2: 30s · Ronda 3: 18s</div>
         <button class="start-btn" id="mainActionBtn">▶ START</button>
       </div>
     </div>
@@ -470,8 +470,8 @@
       let maxPairs = 10;
       let score = 0;
       let level = 1;
-      let timeLimit = 20;
-      let timeRemaining = 20;
+      let timeLimit = 40;
+      let timeRemaining = 40;
       let timerInterval = null;
       let gameRunning = false;
       let gameStarted = false;
@@ -968,7 +968,7 @@
               playLevelCompleteSound();
               if (level < 3) {
                 level++;
-                const times = [20, 15, 10];
+                const times = [40, 30, 18];
                 timeLimit = times[level - 1];
                 msgBox.textContent = `🎉 ¡Ronda ${level-1} completada! Ronda ${level} · ${timeLimit}s`;
                 usedWordSets = [];
@@ -1003,7 +1003,7 @@
 
       // --- START LEVEL ---
       function startLevel() {
-        const times = [20, 15, 10];
+        const times = [40, 30, 18];
         timeLimit = times[level - 1];
         timeRemaining = timeLimit;
 
@@ -1130,7 +1130,7 @@
           level = 1;
           score = 0;
           usedWordSets = [];
-          const times = [20, 15, 10];
+          const times = [40, 30, 18];
           timeLimit = times[0];
           timeRemaining = timeLimit;
           hideOverlay();
@@ -1224,7 +1224,7 @@
         selectedWords = [];
         wordObjects = [];
         usedWordSets = [];
-        const times = [20, 15, 10];
+        const times = [40, 30, 18];
         timeLimit = times[0];
         timeRemaining = timeLimit;
 
