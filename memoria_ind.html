@@ -14,70 +14,72 @@
       padding: 0;
     }
 
+    /* Fondo principal */
     body {
-      background: #0b0e14;
+      background: #FFE800;
       display: flex;
       justify-content: center;
       align-items: center;
       min-height: 100vh;
       font-family: 'Orbitron', sans-serif;
-      padding: 1rem;
+      padding: 0.7rem;
       margin: 0;
     }
 
+    /* Contenedor del juego (Reducido a 490px máx) */
     .game-container {
-      max-width: 700px;
+      max-width: 490px;
       width: 100%;
-      background: #1a1f2b;
-      padding: 2rem 1.5rem 2rem 1.5rem;
-      border-radius: 48px 48px 32px 32px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.8), inset 0 0 0 1px #3b4455;
+      background: #4C12A1;
+      padding: 1.4rem 1.05rem 1.4rem 1.05rem;
+      border-radius: 34px 34px 22px 22px;
+      box-shadow: 0 14px 28px rgba(0,0,0,0.4), inset 0 0 0 1.4px #FF0043;
     }
 
     .title-88m {
       text-align: center;
-      font-size: 2.6rem;
+      font-size: 3.52rem;
       font-weight: 900;
-      letter-spacing: 6px;
+      letter-spacing: 4.2px;
       text-transform: uppercase;
-      color: #c7d0de;
-      text-shadow: 0 0 8px #4f6b8a, 0 0 20px #2d4055;
-      margin-bottom: 0.1rem;
+      color: #FFFFFF;
+      text-shadow: 0 0 7px rgba(255, 255, 255, 0.5);
+      margin-bottom: 0.07rem;
       font-family: 'Orbitron', sans-serif;
     }
 
     .title-sub {
       text-align: center;
-      font-size: 1rem;
-      font-weight: 400;
-      letter-spacing: 8px;
-      color: #FBBF24;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 5.6px;
+      color: #1EA7FD;
       text-shadow: none;
-      margin-top: -6px;
-      margin-bottom: 1rem;
+      margin-top: -4px;
+      margin-bottom: 0.7rem;
       font-family: 'Orbitron', sans-serif;
     }
 
-    /* Top bar: level + stars */
+    /* Barra Superior */
     .top-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #141c26;
-      padding: 0.4rem 1rem;
-      border-radius: 60px;
-      border: 1px solid #314153;
-      margin-bottom: 1.2rem;
+      background: #330A73;
+      padding: 0.35rem 0.84rem;
+      border-radius: 42px;
+      border: 1.4px solid #1EA7FD;
+      margin-bottom: 0.84rem;
     }
 
     .level-display {
-      font-size: 0.9rem;
+      font-size: 1.6rem;
       font-weight: 700;
-      color: #c8daf5;
-      letter-spacing: 1px;
+      color: #FFFFFF;
+      letter-spacing: 0.7px;
     }
     .level-display span {
-      color: #f5c542;
+      color: #FFE800;
     }
 
     .stars-display {
@@ -86,59 +88,61 @@
       gap: 4px;
     }
     .star-icon {
-      color: #f5c542;
-      font-size: 1.6rem;
+      color: #FFE800;
+      font-size: 2.50rem;
       line-height: 1;
-      filter: drop-shadow(0 0 6px #f5b342);
+      filter: drop-shadow(0 0 4px #FFE800);
     }
     .star-count {
-      font-size: 1.2rem;
+      font-size: 1.84rem;
       font-weight: 700;
-      color: #efd28e;
+      color: #FFFFFF;
     }
 
     /* Grid de memorama */
     .memory-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      background: #181e27;
-      padding: 16px;
-      border-radius: 32px;
-      box-shadow: inset 0 0 0 1px #314153;
-      margin-bottom: 1.2rem;
+      gap: 8px;
+      background: #330A73;
+      padding: 11px;
+      border-radius: 22px;
+      box-shadow: inset 0 0 0 1.4px #1EA7FD;
+      margin-bottom: 0.84rem;
       aspect-ratio: 4 / 3;
     }
 
+    /* Carta */
     .card {
-      background: #2c3547;
-      border-radius: 16px;
+      background: #1EA7FD;
+      border-radius: 11px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2.2rem;
+      font-size: 3.54rem;
       cursor: pointer;
       transition: all 0.2s ease;
-      box-shadow: inset 0 -3px 0 #0f131c, 0 3px 0 #3b455a;
+      box-shadow: inset 0 -2.8px 0 #0C74B9, 0 2.8px 0 rgba(0,0,0,0.3);
       aspect-ratio: 1 / 1;
       user-select: none;
       position: relative;
-      color: #d3def0;
-      text-shadow: 0 0 8px #3c5170;
-    }
-
-    .card.matched {
-      background: #1e6b3a;
-      box-shadow: inset 0 -3px 0 #0f3a1e, 0 3px 0 #2d8a4a;
-      cursor: default;
-      opacity: 0.7;
-      transform: scale(0.95);
+      color: #FFFFFF;
     }
 
     .card.flipped {
-      background: #2f3b50;
-      box-shadow: inset 0 0 0 2px #6c8bb0, 0 3px 0 #1d2533;
+      background: #FFFFFF;
+      color: #4C12A1;
+      box-shadow: inset 0 0 0 2.1px #1EA7FD, 0 2.8px 0 rgba(0,0,0,0.2);
       transform: scale(1.02);
+    }
+
+    .card.matched {
+      background: #FF0043;
+      color: #FFE800;
+      box-shadow: inset 0 -2.8px 0 #B3002F, 0 1.4px 0 rgba(0,0,0,0.3);
+      cursor: default;
+      opacity: 0.95;
+      transform: scale(0.95);
     }
 
     .card:not(.flipped):not(.matched) .card-content {
@@ -155,7 +159,7 @@
       justify-content: center;
       width: 100%;
       height: 100%;
-      font-size: 2.2rem;
+      font-size: 1.54rem;
     }
 
     .card .card-back {
@@ -164,8 +168,8 @@
       justify-content: center;
       width: 100%;
       height: 100%;
-      font-size: 4rem;
-      color: #FBBF24;
+      font-size: 3.5rem;
+      color: #FFFFFF;
     }
     .card.flipped .card-back,
     .card.matched .card-back {
@@ -173,89 +177,83 @@
     }
 
     .card:hover:not(.matched):not(.flipped) {
-      background: #2b364b;
-      box-shadow: inset 0 0 0 2px #6c8bb0, 0 3px 0 #1d2533;
-      transform: scale(1.02);
+      background: #39B5FF;
+      transform: scale(1.03);
     }
 
-    /* Emojis estilo Mario */
+    /* Iconos */
     .mario-icon {
-      font-size: 6.5rem;
-      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+      font-size: 5.2rem;
+      filter: drop-shadow(0 1.4px 2.8px rgba(0,0,0,0.2));
     }
 
-    /* Botones */
+    /* Botones de acción */
     .action-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       align-items: center;
-      gap: 12px;
-      margin: 0.6rem 0 0.6rem 0;
+      gap: 8px;
+      margin: 0.42rem 0;
     }
 
     .btn {
-      background: #202a3a;
+      background: #1EA7FD;
       border: none;
-      border-radius: 60px;
-      padding: 0.5rem 1.2rem;
+      border-radius: 42px;
+      padding: 0.42rem 0.98rem;
       font-family: 'Orbitron', sans-serif;
       font-weight: 700;
-      font-size: 0.75rem;
-      letter-spacing: 1px;
-      color: #ccddf7;
-      box-shadow: 0 4px 0 #0a0f17, 0 6px 12px rgba(0,0,0,0.4);
+      font-size: 0.7rem;
+      letter-spacing: 0.7px;
+      color: #FFFFFF;
+      box-shadow: 0 2.8px 0 #0C74B9;
       cursor: pointer;
       transition: 0.08s linear;
       display: inline-flex;
       align-items: center;
       gap: 4px;
-      border: 1px solid #40526b;
       white-space: nowrap;
     }
     .btn:active {
-      transform: translateY(4px);
-      box-shadow: 0 1px 0 #0a0f17;
+      transform: translateY(2.8px);
+      box-shadow: 0 0 0 #0C74B9;
     }
     .btn-primary {
-      background: #3b506e;
-      color: #f0f6ff;
-      border-color: #6782a8;
-      box-shadow: 0 4px 0 #1d283b;
+      background: #1EA7FD;
+      box-shadow: 0 2.8px 0 #0C74B9;
     }
     .btn-warning {
-      background: #3b506e;
-      color: #f0f6ff;
-      border-color: #6782a8;
-      box-shadow: 0 4px 0 #1d283b;
+      background: #FF0043;
+      box-shadow: 0 2.8px 0 #B3002F;
     }
     .btn-success {
-      background: #5a3a6b;
-      color: #f0daf5;
-      border-color: #8a4a9e;
-      box-shadow: 0 4px 0 #3a1a40;
+      background: #FFE800;
+      color: #4C12A1;
+      box-shadow: 0 2.8px 0 #C7B500;
     }
 
     .msg-box {
       text-align: center;
-      min-height: 2.2rem;
-      font-size: 0.8rem;
-      color: #b9cef0;
-      padding: 0.2rem;
-      margin-top: 0.2rem;
-      background: #141c26;
-      border-radius: 60px;
+      min-height: 1.68rem;
+      font-size: 0.595rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      padding: 0.28rem;
+      margin-top: 0.28rem;
+      background: #330A73;
+      border-radius: 42px;
       display: flex;
       align-items: center;
       justify-content: center;
-      border: 1px solid #314153;
+      border: 1.4px solid #1EA7FD;
     }
 
     @media (max-width: 480px) {
-      .game-container { padding: 1.2rem; }
-      .title-88m { font-size: 2rem; }
-      .card .mario-icon { font-size: 1.8rem; }
-      .memory-grid { gap: 8px; padding: 10px; }
+      .game-container { padding: 0.84rem; }
+      .title-88m { font-size: 1.4rem; }
+      .card-content { font-size: 1.26rem; }
+      .memory-grid { gap: 6px; padding: 7px; }
     }
   </style>
 </head>
@@ -288,9 +286,8 @@
   (function() {
     const TOTAL_LEVELS = 15;
     const PAIRS_PER_LEVEL = 8;
-    const TOTAL_CARDS = 16;
 
-    const MARIO_ICONS = ['♞', '♝', '♜', '♛', '♘', '♕', '♕', '♗', '♤', '♡'];
+    const MARIO_ICONS = ['♞', '♝', '♜', '♛', '♘', '♕', '♗', '♤', '♡'];
 
     let currentLevel = 0;
     let starCount = 0;
@@ -306,6 +303,48 @@
     const starCountEl = document.getElementById('starCount');
     const msgBox = document.getElementById('messageBox');
 
+    // --- EFECTOS DE SONIDO (Web Audio API) ---
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+    function playFlipSound() {
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(400, audioCtx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(800, audioCtx.currentTime + 0.08);
+      gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.08);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.08);
+    }
+
+    function playMatchSound() {
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+      
+      const playTone = (freq, start, duration) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, start);
+        gain.gain.setValueAtTime(0.2, start);
+        gain.gain.exponentialRampToValueAtTime(0.01, start + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(start);
+        osc.stop(start + duration);
+      };
+
+      // Arpegio victorioso rápido (Do - Mi - Sol)
+      playTone(523.25, now, 0.1);       // C5
+      playTone(659.25, now + 0.08, 0.1);  // E5
+      playTone(783.99, now + 0.16, 0.25); // G5
+    }
+
+    // --- LÓGICA DEL JUEGO ---
     function generateLevel(levelIndex) {
       const icons = [...MARIO_ICONS];
       for (let i = icons.length - 1; i > 0; i--) {
@@ -393,6 +432,8 @@
       if (card.flipped) return;
       if (flippedCards.length >= 2) return;
 
+      playFlipSound();
+
       card.flipped = true;
       const el = cardElements[index];
       el.classList.add('flipped');
@@ -407,6 +448,8 @@
         const card2 = cards[idx2];
 
         if (card1.icon === card2.icon) {
+          setTimeout(playMatchSound, 150);
+
           card1.matched = true;
           card2.matched = true;
           card1.flipped = false;
@@ -452,13 +495,13 @@
         starCount++;
         starCountEl.textContent = starCount;
         window._starEarnedThisLevel = true;
-        msgBox.textContent = `🌟 ¡Nivel ${currentLevel+1} completado! +1 estrella (total ${starCount}) → avance automático`;
+        msgBox.textContent = `🌟 ¡Nivel ${currentLevel+1} completado! +1 estrella (total ${starCount})`;
 
         setTimeout(() => {
           if (currentLevel < TOTAL_LEVELS - 1) {
             loadLevel(currentLevel + 1);
           } else {
-            msgBox.textContent = `🏆 ¡Completaste los 15 niveles! ¡Eres el maestro del memory!`;
+            msgBox.textContent = `🏆 ¡Completaste todos los niveles!`;
           }
         }, 1200);
       } else {
@@ -499,7 +542,7 @@
           el.classList.add('flipped');
         }
       });
-      msgBox.textContent = `👀 Cartas reveladas · Usa "Verificar" para obtener estrella`;
+      msgBox.textContent = `👀 Cartas reveladas`;
     }
 
     function checkComplete() {
@@ -509,12 +552,12 @@
           starCount++;
           starCountEl.textContent = starCount;
           window._starEarnedThisLevel = true;
-          msgBox.textContent = `🌟 ¡Nivel ${currentLevel+1} completado! +1 estrella (total ${starCount}) → avance automático`;
+          msgBox.textContent = `🌟 ¡Nivel ${currentLevel+1} completado! +1 estrella`;
           setTimeout(() => {
             if (currentLevel < TOTAL_LEVELS - 1) {
               loadLevel(currentLevel + 1);
             } else {
-              msgBox.textContent = `🏆 ¡Completaste los 15 niveles! ¡Eres el maestro del memory!`;
+              msgBox.textContent = `🏆 ¡Completaste todos los niveles!`;
             }
           }, 1200);
         } else {
@@ -522,7 +565,7 @@
         }
       } else {
         const remaining = cards.filter(c => !c.matched).length / 2;
-        msgBox.textContent = `✗ Faltan ${remaining} pares por encontrar. Sigue intentando.`;
+        msgBox.textContent = `✗ Faltan ${remaining} pares por encontrar.`;
       }
     }
 
